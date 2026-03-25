@@ -1,0 +1,13 @@
+.container{
+    width:200px;
+    height: 200px;
+    background-color: aquamarine;
+     /*overflow: hidden; */
+     overflow:scroll;
+
+}
+.img{
+    width: 300px;
+    height: 300px;
+
+}
